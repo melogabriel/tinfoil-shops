@@ -41,7 +41,7 @@ Title: Open NX
 
 ### [Magic Monkei](https://affiliate.magicmonkei.com/pt-BR/signup?ref=opennx)
 
-Paid Tinfoil/Cyberfoil Shop and Homebrew App. [Subscribe](https://affiliate.magicmonkei.com/pt-BR/signup?ref=opennx) to Magic Monkei and access a vast library of Tinfoil games. 
+Paid Tinfoil/Cyberfoil Shop and Homebrew App + Streaming/IPTV Client. [Subscribe](https://affiliate.magicmonkei.com/pt-BR/signup?ref=opennx) to Magic Monkei and access a vast library of Tinfoil games. 
 Next, add your user tinfoil server:
 ```
 Protocol: https
